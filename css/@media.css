@@ -1,0 +1,7 @@
+/* Mobile Media */
+@media (max-width: 480px) {
+    div#countdown {
+        font-size: 2em;
+        padding: 5px;
+    }
+}

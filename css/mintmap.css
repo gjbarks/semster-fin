@@ -11,9 +11,10 @@
 }
 
 html {
-    width: 85%;
-    align-content: center;
+    background-color: #acffdf;
+    background-image: url(../img/editedbg.png);
 }
+
 header {
     background: linear-gradient(to bottom, #f1e0c5, #a89a7d);
     color: #342a21;
@@ -33,7 +34,8 @@ article {
     width: 55%;
     margin-top: 20px;
     float: left;
-    border: 2px solid #342a21
+    border: 2px solid #342a21;
+    height: 300px;
 }
 
 aside {
@@ -43,11 +45,13 @@ aside {
     float: right;
     border: 2px solid #342a21;
     padding: 10px;
+    height: 300px;
 }
 
 article > h3 {
     text-align: center;
     font-family: 'Molle-regular-italic', sans-serif;
+    padding: 10px
 }
 
 aside > img {
@@ -62,4 +66,18 @@ div#countdown {
     text-align: center;
     padding: 10px;
     margin-bottom: 20px;
+}
+
+footer {
+    clear: both;
+    text-align: center;
+    margin-top: 30px;
+    background-color: #487f60;
+    border: 2px solid #1d3e2c;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    width: 100%;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
 }

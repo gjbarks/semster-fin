@@ -35,7 +35,7 @@ article {
     margin-top: 20px;
     float: left;
     border: 2px solid #342a21;
-    height: 300px;
+    
 }
 
 aside {
@@ -45,18 +45,22 @@ aside {
     float: right;
     border: 2px solid #342a21;
     padding: 10px;
-    height: 300px;
+    color: #342a21;
+}
+
+.center {
+    display: block;
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-right: auto;
+    margin-left: auto;
+    border: 1px solid #487f60
 }
 
 article > h3 {
     text-align: center;
     font-family: 'Molle-regular-italic', sans-serif;
     padding: 10px
-}
-
-aside > img {
-    max-width: 200px;
-    max-height: 200px;
 }
 
 div#countdown {
